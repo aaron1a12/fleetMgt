@@ -1,0 +1,43 @@
+Title: Analysis and Design
+Name: Aaron Escobar
+Date: Monday, 11/30/2026
+Project2
+
+Object Oriented Design Process
+Analysis
+    Domain
+        main program
+        boat
+        boat type
+    Function points
+        print fleet
+        add boat
+        remove boat
+        process expense
+        find boat index
+        load from csv
+        load from database
+        save to database
+    Scenarios
+        user loads the program at first run
+        no existing csv
+        user adds boat
+        user removes boat
+Design
+    Classes and objects
+        Boat class
+        Boat enum
+    Data of objects and classes
+        Data of the Boat class:
+            private BoatType boatType;
+            private String boatName;
+            private int manufactureYear;
+            private String makeModel;
+            private int lengthInFeet;
+            private double purchasePrice;
+            private double expenses;
+
+    Methods of objects and classes
+        Methods of the Boat class:
+            Default constructor.
+            Constructor with 6 parameters. One for each data member.

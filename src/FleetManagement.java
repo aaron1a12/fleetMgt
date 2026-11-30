@@ -65,7 +65,6 @@ public class FleetManagement {
      * @return An ArrayList of Boat objects read from the file.
      */
     private static ArrayList<Boat> loadFromCsv(String csvFileName) {
-
         ArrayList<Boat> fleet;
         BufferedReader reader;
         String currentLine;
@@ -106,7 +105,6 @@ public class FleetManagement {
      * @param databaseFileName The path to the serialized database file.
      * @return The deserialized ArrayList of Boat objects.
      */
-    @SuppressWarnings("unchecked")
     private static ArrayList<Boat> loadFromDatabase(String databaseFileName) {
 
         ArrayList<Boat> fleet;
@@ -284,7 +282,7 @@ public class FleetManagement {
         targetBoat = fleet.get(foundIndex);
 
         if (targetBoat.authorizeExpense(expenseAmount)) {
-            System.out.printf("Expense authorized, $%.2f spent.%n%n", expenseAmount);
+            System.out.printf("Expense authorized, $%.2f spent.%n%n", targetBoat.getExpenses());
         } else {
             remainingBudget = targetBoat.getPurchasePrice() - targetBoat.getExpenses();
             System.out.printf("Expense not permitted, only $%.2f left to spend.%n%n",
